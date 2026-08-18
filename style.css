@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #1a2016; /* Verde oliva bem escuro */
+  color: #f1f5f9;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.calculator-container {
+  background-color: #242c1f;
+  border: 1px solid #3f5237;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+header h1 {
+  font-size: 1.5rem;
+  color: #a3e635; /* Verde oliva claro */
+  margin-bottom: 5px;
+}
+
+header p {
+  font-size: 0.9rem;
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.95rem;
+}
+
+select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  background-color: #1a2016;
+  color: #ffffff;
+  border: 1px solid #4a5d40;
+  outline: none;
+  font-size: 0.95rem;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.checkbox-group label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #1a2016;
+  padding: 10px 12px;
+  border-radius: 6px;
+  border: 1px solid #33422b;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.checkbox-group label:hover {
+  border-color: #a3e635;
+}
+
+.checkbox-group input[type="checkbox"] {
+  accent-color: #a3e635;
+  width: 16px;
+  height: 16px;
+}
+
+.total-box {
+  background-color: #1a2016;
+  border: 1px solid #a3e635;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 25px 0 15px 0;
+}
+
+.total-box span {
+  font-size: 1rem;
+}
+
+.total-box strong {
+  font-size: 1.4rem;
+  color: #a3e635;
+}
+
+.btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #25d366; /* Verde WhatsApp */
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+.btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}

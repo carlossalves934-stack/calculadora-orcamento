@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora de Orçamento - Apex Performance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="calculator-container">
+    <header>
+      <h1>Simulador de Orçamento</h1>
+      <p>Selecione o veículo e os serviços desejados</p>
+    </header>
+
+    <form id="calc-form">
+      <!-- Opção do Veículo -->
+      <section class="form-group">
+        <label for="car-type"><strong>1. Tipo de Veículo:</strong></label>
+        <select id="car-type" required>
+          <option value="1">Pequeno (Hatch)</option>
+          <option value="1.2">Médio (Sedan / Crossover)</option>
+          <option value="1.5">Grande (SUV / Pick-up)</option>
+        </select>
+      </section>
+
+      <!-- Serviços Disponíveis -->
+      <section class="form-group">
+        <label><strong>2. Escolha os Serviços:</strong></label>
+        
+        <div class="checkbox-group">
+          <label><input type="checkbox" class="service" value="150"> Lavagem Detalhada - R$ 150</label>
+          <label><input type="checkbox" class="service" value="350"> Higienização Interna - R$ 350</label>
+          <label><input type="checkbox" class="service" value="600"> Polimento Técnico - R$ 600</label>
+          <label><input type="checkbox" class="service" value="1200"> Vitrificação de Pintura - R$ 1200</label>
+        </div>
+      </section>
+
+      <!-- Exibição do Total -->
+      <div class="total-box">
+        <span>Valor Estimado:</span>
+        <strong id="total-price">R$ 0,00</strong>
+      </div>
+
+      <!-- Botão para Envio -->
+      <button type="button" id="whatsapp-btn" class="btn">Solicitar Agendamento via WhatsApp</button>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
